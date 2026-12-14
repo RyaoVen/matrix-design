@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matrix Design"
+  short_description: "沿用 Matrix 的产品叙事和设计语言，设计与评审官网、工作台和聊天界面"
+  default_prompt: "用 $matrix-design 为 Matrix 设计任务结果页，让用户一眼看出做了什么、还缺什么、下一步能做什么。"
